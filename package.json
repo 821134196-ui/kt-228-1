@@ -1,0 +1,21 @@
+{
+  "name": "ski-resort-management",
+  "version": "1.0.0",
+  "private": true,
+  "description": "滑雪雪场雪票与教练预约全栈应用",
+  "workspaces": [
+    "backend",
+    "frontend/visitor",
+    "frontend/coach",
+    "frontend/admin"
+  ],
+  "scripts": {
+    "dev:backend": "npm run dev --workspace=backend",
+    "dev:visitor": "npm run dev --workspace=frontend/visitor",
+    "dev:coach": "npm run dev --workspace=frontend/coach",
+    "dev:admin": "npm run dev --workspace=frontend/admin",
+    "build:backend": "npm run build --workspace=backend",
+    "build:all": "npm run build --workspaces",
+    "start:backend": "npm run start --workspace=backend"
+  }
+}
